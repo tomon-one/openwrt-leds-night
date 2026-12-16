@@ -42,6 +42,10 @@ Run these commands on the router over SSH.
 
 The next cron job, clock synchronization, or `auto` command reapplies the schedule.
 
+## License
+
+[GNU General Public License v2.0 only (GPL-2.0-only)](LICENSE).
+
 <sub>Built long before daylight</sub>
 
 ---
@@ -87,5 +91,9 @@ ssh root@192.168.1.1 'sh -s' < leds-restore.sh
 ```
 
 Следующее задание cron, синхронизация часов или команда `auto` снова применят расписание.
+
+### Лицензия
+
+[GNU General Public License версии 2.0 (GPL-2.0-only)](LICENSE).
 
 <sub>Собрано задолго до рассвета</sub>
